@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Chess Simple AI
+Exec=webapp-container --app-id="chesssimple.alaskalinuxuser" $@ www/index.html
+Icon=assets/logo.svg
+Terminal=false
+Type=Application
+X-Lomiri-Touch=true
